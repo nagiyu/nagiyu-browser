@@ -27,19 +27,6 @@ npm run check:package  # pack した tarball を、使う側と同じ形で読�
 
 PR では `.github/workflows/check.yml` が同じ検査を流す。
 
-## 作った直後にやること
-
-<!-- やり終えたら、この節は消す -->
-
-### npmjs.com の設定
-
-`@nagiyu/browser` は公開済みで、0.2.0 までは nagiyu-platform から publish していた。このリポジトリの `.github/workflows/publish.yml` から出せるように、npmjs.com の @nagiyu/browser の Settings → Trusted Publisher に、GitHub Actions として次を追加で登録する。nagiyu-platform 向けの登録は消さない。トークンは使わない。
-
-- Organization or user: `nagiyu`
-- Repository: `nagiyu-browser`
-- Workflow filename: `publish.yml` (登録に使うので、ファイル名を変えない)
-- allowed actions に `npm publish` を付ける。付けないと publish が 403 になる
-
 ## ブランチとリリース
 
 - 既定のブランチは `develop`。作業ブランチから `develop` へ PR で入れる
