@@ -13,7 +13,7 @@ tarball=$(cd "$repo_dir" && npm pack --silent --pack-destination "$work_dir" | t
 consumer="$work_dir/consumer"
 mkdir -p "$consumer"
 cd "$consumer"
-# package.json に type を書かず、既定の CommonJS の使う側にする。ESM の確認は .mjs で行う
+# package.json に type を書かず、既定の CommonJS の使う側にする
 npm init -y >/dev/null
 # 依存の @nagiyu/common も一緒に入る (npm から取れる公開済みの版)
 npm install --silent --no-save --no-package-lock "$work_dir/$tarball" typescript@6 @types/node@26
