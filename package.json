@@ -1,6 +1,6 @@
 {
   "name": "@nagiyu/browser",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "ブラウザの API (クリップボード、localStorage、Web Push) を、エラー処理と SSR への対応つきで使うためのラッパー",
   "license": "MIT OR Apache-2.0",
   "repository": {
