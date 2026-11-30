@@ -8,4 +8,4 @@
 ## このリポジトリ固有のこと
 
 - `@nagiyu/browser` を出す。中身は nagiyu-platform の `libs/browser` から移したもので、0.2.0 までは nagiyu-platform から publish していた
-- `docs/` の文書は frontmatter の `sources` に出典を持つが、nagiyu-platform のような `sources_hash` の検査はない。`sources` に含まれるコードを変えたら、文書の本文が今のコードと合っているかを自分で確かめる
+- `docs/` の文書は frontmatter の `sources` に出典を持ち、`sources_hash` で出典のコードに追従しているかを PR で検査する (`.github/workflows/docs-sources.yml`)。落ちたら、文書の本文が今のコードと合っているかを見直してから、コメントに出るハッシュを書く
