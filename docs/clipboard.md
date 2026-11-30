@@ -1,6 +1,7 @@
 ---
 sources:
   - src/clipboard.ts
+sources_hash: 7eef753e2063173e9b63fc83b68a5e159204cbe857ad32e5ae6ca2e362582583
 ---
 
 # クリップボード
