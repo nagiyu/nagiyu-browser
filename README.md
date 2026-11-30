@@ -10,7 +10,7 @@
 |---|---|---|
 | `@nagiyu/browser` | クリップボードの読み書き、localStorage の読み書き、Web Push のブラウザ側 (購読・解除・再購読と Service Worker の登録) | `@nagiyu/common` |
 
-CommonJS (`require`) と、バンドラー (Next.js など) を通した `import` で読める。Node の ESM から直接 `import` すると、相対 import に拡張子が無いため `ERR_MODULE_NOT_FOUND` になる (0.2.0 から同じ)。
+ESM (`import`) と CommonJS (`require`) の両方で読める。
 
 各機能の振る舞いは [`docs/`](./docs/) にある。
 

@@ -6,10 +6,10 @@
  */
 
 // Clipboard API utilities
-export { readFromClipboard, writeToClipboard } from './clipboard';
+export { readFromClipboard, writeToClipboard } from './clipboard.js';
 
 // localStorage utilities
-export { getItem, setItem, removeItem } from './localStorage';
+export { getItem, setItem, removeItem } from './localStorage.js';
 
 // Web Push utilities
 export {
@@ -20,5 +20,5 @@ export {
   refreshPushSubscription,
   unsubscribePush,
   PUSH_ERROR_MESSAGES,
-} from './push';
-export type { SubscribePushOptions, PushEndpointOptions } from './push';
+} from './push.js';
+export type { SubscribePushOptions, PushEndpointOptions } from './push.js';
