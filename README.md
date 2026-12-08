@@ -12,7 +12,7 @@
 
 ESM (`import`) と CommonJS (`require`) の両方で読める。
 
-各機能の振る舞いは [`docs/`](./docs/) にある。
+各機能の振る舞いは [`docs/`](./docs/) にあり、[サイト](https://nagiyu.github.io/nagiyu-browser/) でも読める。
 
 ## 開発
 
@@ -26,6 +26,15 @@ npm run check:package  # pack した tarball を、使う側と同じ形で読�
 ```
 
 PR では `.github/workflows/check.yml` が同じ検査を流す。
+
+## docs のサイト
+
+`docs/` の文書を、VitePress のサイト (`docs-site/`) で、このリポジトリの GitHub Pages に公開する。公開先は `https://nagiyu.github.io/nagiyu-browser/`。
+
+- PR では、`.github/workflows/check.yml` の `docs-site` ジョブが、サイトの lint・整形・テスト・型・ビルドを確かめる。文書が `docs/layout.json` の配置に当たらないと、ビルドが落ちる
+- `develop` への push で、`.github/workflows/docs-pages-deploy.yml` が公開する
+- `docs-site/` は、ルートとは別の npm プロジェクトである。サイトの依存を、配るパッケージの依存と lockfile に混ぜないためである
+- 手元で見るときは、`docs-site/` で `npm ci` と `npm run dev` を実行する
 
 ## ブランチとリリース
 
