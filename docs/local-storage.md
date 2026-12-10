@@ -1,6 +1,7 @@
 ---
 sources:
   - src/localStorage.ts
+sources_hash: c5ee6e12ae733fc37217db85812e95ec566e41b2c19e8b35796a2632b8c08b5a
 ---
 
 # localStorage
