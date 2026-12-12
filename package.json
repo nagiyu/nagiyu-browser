@@ -35,7 +35,7 @@
     "check:package": "bash scripts/check-package.sh"
   },
   "dependencies": {
-    "@nagiyu/common": "^0.2.0"
+    "@nagiyu/common": "^0.3.0"
   },
   "engines": {
     "node": ">=26"
