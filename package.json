@@ -1,6 +1,6 @@
 {
   "name": "@nagiyu/browser",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "ブラウザの API (クリップボード、localStorage、Web Push) を、エラー処理と SSR への対応つきで使うためのラッパー",
   "license": "MIT OR Apache-2.0",
   "repository": {
@@ -35,7 +35,7 @@
     "check:package": "bash scripts/check-package.sh"
   },
   "dependencies": {
-    "@nagiyu/common": "^0.2.0"
+    "@nagiyu/common": "^0.3.0"
   },
   "engines": {
     "node": ">=26"
