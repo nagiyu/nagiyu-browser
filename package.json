@@ -42,9 +42,9 @@
   },
   "devDependencies": {
     "@jest/types": "^30.5.1",
-    "@nagiyu/eslint-config": "^0.1.1",
-    "@nagiyu/toolchain": "^0.2.0",
-    "@nagiyu/tsconfig": "^0.1.1",
+    "@nagiyu/eslint-config": "^0.2.0",
+    "@nagiyu/toolchain": "^0.3.0",
+    "@nagiyu/tsconfig": "^0.2.0",
     "jest-environment-jsdom": "^30.5.2"
   }
 }
