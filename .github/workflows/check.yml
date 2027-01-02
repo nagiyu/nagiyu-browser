@@ -1,11 +1,11 @@
 name: check
 
-# master に入る前に、ビルド・テスト・lint・整形と、pack した tarball を使う側から読めるかを確かめる。
+# PR で、ビルド・テスト・lint・整形と、pack した tarball を使う側から読めるかを確かめる。
 # files や exports、ビルドを書き損じたまま publish すると、版を 1 つ無駄にするため。
 # docs のサイト (docs-site/) も、docs-site ジョブで確かめる
 on:
   pull_request:
-    branches: [develop, master, 'integration/**']
+    branches: [develop, release, master, 'integration/**']
 
 permissions:
   contents: read
