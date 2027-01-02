@@ -44,7 +44,6 @@ PR では `.github/workflows/check.yml` が同じ検査を流す。
 - 版は `package.json` の `version` に持つ。リリースのときに、`release` に向けた PR で上げる (`npm version X.Y.Z --no-git-tag-version` で `package-lock.json` もそろう)
 - `master` に入ると、その版が未公開なら npmjs.com へ publish される。公開済みなら何もしない
 - dev 環境へデプロイする資材を持たないので、dev のロックは使わない
-- 依存には、ほかのパッケージの公開済みの版だけを使う
 
 ## ライセンス
 
